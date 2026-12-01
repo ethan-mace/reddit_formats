@@ -1,0 +1,27 @@
+# OP is a karma-farming bot
+## Downvote and Report as Spam > Excessive reposting to farm karma or manipulate conversations 
+
+**How to spot a karma-farming bot:**
+* **Brand New Accounts:** The account was created within the last few days and is immediately spamming high-traffic subreddits.
+* **The "Wake Up" Pattern:** Conversely, the account was created months or years ago but sat completely dormant until suddenly posting relentlessly over the last 48 hours.
+* **The Username:** They often use Reddit's default generated name format: `Word-Word-1234` or `Firstname_Lastname1234`.
+* **Stolen Content:** They almost exclusively repost high-performing, older submissions from the top all-time pages of major subreddits. 
+* **Replies to Its Own Post:** They often leave an immediate comment on their own submission to double-dip on karma and simulate active engagement.
+* **Copied Comments:** If they do comment, it is usually a copy-pasted top comment stolen from the original thread, or a generic AI-generated response. They never engage in actual conversation.
+* **Context Clues:** The title doesn't make sense for the current date (e.g., referencing a holiday in the wrong month, or claiming "my puppy today" on an image that has been circulating since 2015).
+
+**"But I agree with the post/it's a cute picture, why should I downvote?"**
+Even if the content itself is harmless, it is stolen. Upvoting it gives the bot exactly what it wants: the karma required to bypass subreddit posting filters and mimic a legitimate human user. 
+
+Today, it posts a relatable meme. Tomorrow, that "trusted" account is weaponized or sold to the highest bidder. By upvoting content from a bot, you are actively empowering future scams and manipulation.
+
+Here are the core malicious purposes behind these accounts once they farm enough karma: 
+
+* Bypassing posting restrictions for spam
+* Selling accounts for profit
+* Stealth marketing (Astroturfing) and fake product reviews
+* Political propaganda and coordinated disinformation campaigns
+* Executing phishing, crypto, and dropshipping scams
+
+Don't feed the bots. Downvote, report for *Spam > Excessive reposting to farm karma or manipulate conversations*, and move on.
+
