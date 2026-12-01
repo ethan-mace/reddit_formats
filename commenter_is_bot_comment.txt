@@ -1,0 +1,26 @@
+# The commenter I'm replying to is a karma-farming bot
+## Downvote and Report as Spam > Excessive reposting to farm karma or manipulate conversations 
+
+**How to spot a comment bot:**
+* **Stolen Comments:** They copy-paste a highly upvoted comment from a previous time the post was shared, or steal another user's comment from elsewhere in this exact thread.
+* **Piggybacking:** They frequently reply directly to the top comment to hijack visibility and maximize their upvotes.
+* **Brand New Accounts:** The account was created within the last few days and is immediately spamming high-traffic subreddits.
+* **The "Wake Up" Pattern:** Conversely, the account was created months or years ago but sat completely dormant until suddenly posting relentlessly over the last 48 hours.
+* **The Username:** They often use Reddit's default generated name format: `Word-Word-1234` or `Firstname_Lastname1234`.
+* **Scam Rings:** You will often see them working in pairs—one bot posts a picture of a t-shirt, poster, or mug, a second bot asks "Where can I get this?", and a third bot replies with a sketchy link.
+
+**"But it's a funny/helpful comment, why should I downvote?"**
+Even if the comment itself is great, it was stolen from a real person. Upvoting it gives the bot exactly what it wants: the comment karma required to bypass subreddit posting filters and mimic a legitimate human user. 
+
+Today, it copies a popular joke. Tomorrow, that "trusted" account is weaponized or sold to the highest bidder. By upvoting stolen comments, you are actively empowering future scams and manipulation.
+
+Here are the core malicious purposes behind these accounts once they farm enough karma: 
+
+* Bypassing subreddit restrictions to post spam and malicious links
+* Selling accounts for profit
+* Stealth marketing (Astroturfing) and fake product reviews
+* Political propaganda and coordinated disinformation campaigns
+* Executing phishing, crypto, and dropshipping scams
+
+Don't feed the bots. Downvote, report for *Spam > Excessive reposting to farm karma or manipulate conversations*, and move on.
+
