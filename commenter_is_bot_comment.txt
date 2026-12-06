@@ -24,3 +24,4 @@ Here are the core malicious purposes behind these accounts once they farm enough
 
 Don't feed the bots. Downvote, report for *Spam > Excessive reposting to farm karma or manipulate conversations*, and move on.
 
+Want to use this comment to help fight the bots? [Copy it from here.](https://github.com/ethan-mace/reddit_formats/blob/main/commenter_is_bot_comment.txt)
